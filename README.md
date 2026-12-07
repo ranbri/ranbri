@@ -1,41 +1,25 @@
+# Ran Bar Ilan
 
-<p align="center"> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Angular_full_color_logo.svg" width="40" height="40" alt="Angular-logo">
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React-Logo" width="60" height="40">
-<img src="https://miro.medium.com/max/512/1*314zAbKFKYTuxHNwRO07SA.png" alt="NodeJs-Logo" width="80" height="40">
-<img src="https://cdn.worldvectorlogo.com/logos/html-1.svg" width="40" height="40" alt="HTML-Logo">
-<img src="https://static.cdnlogo.com/logos/c/18/css.svg" width="40" height="40" alt="CSS-Logo">
-<img src="https://camo.githubusercontent.com/c38bf4a44750bd9b576a2259a5074dd277d63f0a412b5b1f31f54e516711ef5b/687474703a2f2f736173732d6c616e672e636f6d2f6173736574732f696d672f7374796c6567756964652f7365616c2d636f6c6f722d61656630333534632e706e67" alt="Scss-Logo" width="40" height="40">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1024px-Unofficial_JavaScript_logo_2.svg.png" alt="JS-Logo" width="40" height="40">
-<img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" width="40" alt="TS-Logo"  height="40">
-<img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" alt="MongoDB-Logo" width="40" height="40">
-</p>
+**Full-Stack Developer | Python, JavaScript, AI-Assisted Development**
 
+Full-stack developer working in Python and JavaScript/TypeScript (Node.js, React, Angular). My background includes support automation at Wolt, where I built internal tools and workflows used by the whole support team, and a BSc in Biology from Tel Aviv University with programming and data-science coursework. I build projects end to end and use AI coding assistants as part of my development workflow.
 
+**Contact:** [LinkedIn](https://www.linkedin.com/in/ran-bar-ilan) · [Email](mailto:rawown@gmail.com)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=24&lines=Welcom+To+My+GitHub.)](https://git.io/typing-svg)<br>
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%23F70000&size=12&duration=10000&lines=Please+take+off+your+shoes+before+entering...)](https://git.io/typing-svg)
-<h3 align="center"><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">My name is Ran Bar Ilan and i'm a ✨ Fullstack Developer✨</h3>
-<p align="center">
-    <img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Linkedin_unofficial_colored_svg-512.png" width="20" height="20" alt="Linkedin-logo">
-<a href="https://www.linkedin.com/in/ran-bar-ilan"> LinkedIn</a>
-     ·
-    <img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Facebook_colored_svg_copy-512.png" width="20" height="20" alt="Facebook-logo"><a href="https://www.facebook.com/ranbarilan"> Facebook</a>
-    ·
-    <img src="https://cdn4.iconfinder.com/data/icons/social-media-logos-6/512/112-gmail_email_mail-256.png" width="20" height="20" alt="Gmail-logo">
-    <a href="mailto:rawown@gmail.com">Email</a>
-  </p>
+## University projects
 
+- **[hep-alignment-scoring](https://github.com/ranbri/hep-alignment-scoring)** — Python implementation of the HEP score for multiple sequence alignment quality, validated against the published reference values (including gap handling) and run over ~400 alignments.
+- **[bat-movement-detection](https://github.com/ranbri/bat-movement-detection)** — Movement detection in Egyptian fruit bats from four-channel security-camera video: video merge and cleanup pipeline, OpenCV motion features, and a custom CNN-BiLSTM model, evaluated against manual annotation and a rule-based baseline.
 
+## Personal projects
 
+- **[workbench](https://github.com/ranbri/workbench)** — Workbench, an offline, self-hosted project log for DIY builds (Node.js): one Instructables-style page per project, with overview, bill of materials, numbered steps, notes and attached files. Built with AI assistance.
+- **TradingDesk** (private) — Personal stock scanner and backtester: a Python rule engine over a 15-stock roster, validated on 10+ years of price data, with a signal log and paper-trading integration via the IB Gateway API. Available on request.
+- **[Shipoopy](https://github.com/ranbri/Shipoopy)** — Full-stack course project: Angular 8 front end with a Node.js back end.
+- **[Dizzy-Bank](https://github.com/ranbri/Dizzy-Bank)** — Course project (HTML/JavaScript).
+- **[Online-Coin-Trade](https://github.com/ranbri/Online-Coin-Trade)** — Course project: jQuery front end working against a public API.
+- **[MyTaskBoard](https://github.com/ranbri/MyTaskBoard)** — Vanilla JavaScript task board (2020).
 
-#### :mag_right: Here u can find: :mag:
-1. Angular & React projects. 
-2. a backend server using Node.js.
-3. Some vanilla Javascript and jQuery projects.
-4. Databases with MongoDB or SQL.
-5. SCSS or CSS design with Bootstrap.
+## Skills
 
-
-##### :eyes: Take a look at my projects! :eyes:
-
+Python · JavaScript · TypeScript · Node.js · React · Angular · HTML/CSS/SCSS · Bootstrap · MongoDB · SQL · Google Apps Script · Linux · Docker
